@@ -1,0 +1,139 @@
+{
+  "backend": "tfidf",
+  "precision_at_1": 0.583,
+  "hit_at_3": 0.917,
+  "results": [
+    {
+      "class": "dustparticle",
+      "query": "tiny dark specks of dust scattered on the yoghurt surface",
+      "top1": "dustparticle",
+      "top3": [
+        "dustparticle",
+        "foam",
+        "dustparticle"
+      ],
+      "score": 0.425
+    },
+    {
+      "class": "eyelash",
+      "query": "a short thin curved eyelash in the product",
+      "top1": "eyelash",
+      "top3": [
+        "eyelash",
+        "eyelash",
+        "underfill"
+      ],
+      "score": 0.308
+    },
+    {
+      "class": "foam",
+      "query": "froth and clusters of small bubbles on top of the yoghurt",
+      "top1": "foam",
+      "top3": [
+        "foam",
+        "waterbubble",
+        "insect"
+      ],
+      "score": 0.384
+    },
+    {
+      "class": "hair",
+      "query": "a long strand of human hair lying across the yoghurt",
+      "top1": "eyelash",
+      "top3": [
+        "eyelash",
+        "hair",
+        "hair"
+      ],
+      "score": 0.246
+    },
+    {
+      "class": "insect",
+      "query": "a fly or bug found in the yoghurt cup",
+      "top1": "cup",
+      "top3": [
+        "cup",
+        "cup",
+        "cup"
+      ],
+      "score": 0.215
+    },
+    {
+      "class": "overfill",
+      "query": "yoghurt filled too high up to the rim of the cup",
+      "top1": "cup",
+      "top3": [
+        "cup",
+        "overfill",
+        null
+      ],
+      "score": 0.214
+    },
+    {
+      "class": "plasticparticle",
+      "query": "a sharp coloured fragment of plastic in the yoghurt",
+      "top1": "plasticparticle",
+      "top3": [
+        "plasticparticle",
+        "plasticparticle",
+        "plasticparticle"
+      ],
+      "score": 0.497
+    },
+    {
+      "class": "residue",
+      "query": "lumps and clots of residue on the surface",
+      "top1": "residue",
+      "top3": [
+        "residue",
+        "residue",
+        "residue"
+      ],
+      "score": 0.447
+    },
+    {
+      "class": "underfill",
+      "query": "cup filled below the target level, not enough yoghurt",
+      "top1": "overfill",
+      "top3": [
+        "overfill",
+        "underfill",
+        "cup"
+      ],
+      "score": 0.402
+    },
+    {
+      "class": "waterbubble",
+      "query": "large glossy pockets of water on the surface",
+      "top1": "waterbubble",
+      "top3": [
+        "waterbubble",
+        "waterlayer",
+        "foam"
+      ],
+      "score": 0.374
+    },
+    {
+      "class": "waterlayer",
+      "query": "whey separated as a liquid layer on top, syneresis",
+      "top1": "waterlayer",
+      "top3": [
+        "waterlayer",
+        "waterlayer",
+        "waterbubble"
+      ],
+      "score": 0.431
+    },
+    {
+      "class": "cup",
+      "query": "the plastic yoghurt container itself",
+      "top1": "plasticparticle",
+      "top3": [
+        "plasticparticle",
+        "cup",
+        "plasticparticle"
+      ],
+      "score": 0.212
+    }
+  ]
+}

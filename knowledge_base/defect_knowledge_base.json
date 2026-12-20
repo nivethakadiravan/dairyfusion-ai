@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "title": "DairyFusion AI - Yoghurt Cup Defect Knowledge Base",
+    "version": "1.0",
+    "note": "Structured reference written for this project from general dairy quality-control practice. Severity levels and dispositions are illustrative inspection rules for the demo system, not a regulatory standard."
+  },
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "cup",
+      "display_name": "Yoghurt cup",
+      "category": "Object",
+      "severity": "none",
+      "description": "The yoghurt cup container itself. It is detected in every image to locate the product and to give context for where defects sit (centre, edge, rim) and how large they are relative to the cup.",
+      "visual_cues": "Round or oval white or translucent container with a rim, viewed from above, filled with yoghurt.",
+      "possible_causes": "Not a defect.",
+      "risk": "None. Detecting the cup confirms that a product is present and correctly positioned in front of the camera.",
+      "recommended_action": "No action. If no cup is detected, check camera alignment, lighting or conveyor positioning before trusting other results."
+    },
+    {
+      "class_id": 1,
+      "name": "dustparticle",
+      "display_name": "Dust particle",
+      "category": "Physical contaminant",
+      "severity": "major",
+      "description": "Small dark specks of dust or fine debris on the yoghurt surface. Typically only a few pixels wide, making it the hardest defect to see by eye at line speed.",
+      "visual_cues": "Tiny dark dots, often several scattered across the surface, roughly 30-60 px in a 640 px image.",
+      "possible_causes": "Airborne dust in the filling hall, poorly filtered air supply, open cups waiting too long before sealing, dirty packaging material or lids.",
+      "risk": "Indicates a hygiene gap in the filling area. Visible specks cause consumer complaints and point to possible wider contamination of the environment.",
+      "recommended_action": "Reject the cup. Inspect air filtration (HEPA) and the time cups stay open before sealing; check cleanliness of lid and cup magazines; increase environmental monitoring."
+    },
+    {
+      "class_id": 2,
+      "name": "eyelash",
+      "display_name": "Eyelash",
+      "category": "Physical contaminant",
+      "severity": "critical",
+      "description": "A single eyelash lying on or in the yoghurt. A human-origin foreign body that is very small and thin.",
+      "visual_cues": "Short, thin, dark curved line, much shorter than a hair (around 40 px in a 640 px image).",
+      "possible_causes": "Operator near open product without correct protective equipment, gaps in personal hygiene practice during manual handling or line interventions.",
+      "risk": "Human-origin foreign body: a food-safety and brand-reputation issue that consumers treat as serious contamination.",
+      "recommended_action": "Reject the cup and hold the batch segment for review. Reinforce PPE rules (hairnets, beard snoods, no exposed face near open product) and review manual interventions at the filler."
+    },
+    {
+      "class_id": 3,
+      "name": "foam",
+      "display_name": "Foam",
+      "category": "Liquid condition",
+      "severity": "minor",
+      "description": "Foam or froth on the yoghurt surface, appearing as clusters of small bubbles. Affects appearance and can indicate air being whipped into the product.",
+      "visual_cues": "Patches of small round bubbles, often large areas (about 200 x 150 px) covering part of the surface.",
+      "possible_causes": "Excessive agitation or pumping speed, air leaks on the suction side of pumps, filling nozzle height or speed set too high, product temperature outside target.",
+      "risk": "Mainly a quality and appearance defect. Heavy foaming may also cause inaccurate fill volume.",
+      "recommended_action": "Send for review; release if within appearance limits. Check pump seals for air ingress, reduce filling speed or nozzle drop height, verify product temperature."
+    },
+    {
+      "class_id": 4,
+      "name": "hair",
+      "display_name": "Hair",
+      "category": "Physical contaminant",
+      "severity": "critical",
+      "description": "A strand of hair on or in the yoghurt. One of the most common and most complained-about foreign bodies in food.",
+      "visual_cues": "Long, thin, dark curving line, often crossing a large part of the surface (bounding box around 180 x 170 px).",
+      "possible_causes": "Hairnets missing or worn incorrectly, operators handling open product, hair carried in on clothing, gaps in changing-room procedures.",
+      "risk": "Human-origin foreign body: food-safety and strong consumer-complaint risk.",
+      "recommended_action": "Reject the cup and hold the batch segment for review. Audit hairnet and PPE compliance, check lint rollers and changing-room procedures, review who accessed the line."
+    },
+    {
+      "class_id": 5,
+      "name": "insect",
+      "display_name": "Insect",
+      "category": "Physical contaminant",
+      "severity": "critical",
+      "description": "An insect (fly, small beetle or similar) in or on the yoghurt. A serious foreign body that indicates a pest-control failure.",
+      "visual_cues": "Small dark body, sometimes with visible wings or legs, typically about 40 x 34 px.",
+      "possible_causes": "Gaps in pest control, open doors or damaged screens near the filling area, insect-o-cutors not working, cups left open before sealing.",
+      "risk": "High food-safety risk and potential product recall trigger. Strong regulatory and brand-reputation impact.",
+      "recommended_action": "Reject the cup, quarantine the batch segment and escalate to the QA manager. Inspect pest-control devices, door and window screens, and review pest-control records."
+    },
+    {
+      "class_id": 6,
+      "name": "overfill",
+      "display_name": "Overfill",
+      "category": "Fill level",
+      "severity": "major",
+      "description": "The cup is filled above the target level. Product reaches too close to, or onto, the rim.",
+      "visual_cues": "Yoghurt covering almost the whole cup opening up to the rim; very large bounding box (around 500 x 375 px).",
+      "possible_causes": "Filler dosing set too high, worn or mis-calibrated dosing piston, drip from nozzles, product viscosity or temperature change.",
+      "risk": "Product on the rim prevents a good lid seal, which can lead to leakage and spoilage. Also gives away product and increases cost.",
+      "recommended_action": "Reject the cup. Recalibrate filler dose, check nozzles for dripping, and verify net weight on a sample of cups."
+    },
+    {
+      "class_id": 7,
+      "name": "plasticparticle",
+      "display_name": "Plastic particle",
+      "category": "Physical contaminant",
+      "severity": "critical",
+      "description": "A fragment of plastic in or on the yoghurt, often coloured and with sharp edges.",
+      "visual_cues": "Small, often brightly coloured piece with straight or sharp edges (about 90 x 70 px).",
+      "possible_causes": "Broken plastic equipment parts, cracked scoops, damaged packaging film or cups, worn conveyor guides.",
+      "risk": "Hard foreign body: risk of injury (choking or cuts) and a common recall reason.",
+      "recommended_action": "Reject the cup, quarantine the batch segment, and inspect all plastic parts on the line for damage. Check against the hard-plastics register and run metal/X-ray or vision checks downstream."
+    },
+    {
+      "class_id": 8,
+      "name": "residue",
+      "display_name": "Residue",
+      "category": "Liquid condition",
+      "severity": "major",
+      "description": "Lumps, clots or residue of product or foreign material on the surface, giving an uneven, non-uniform appearance.",
+      "visual_cues": "Irregular lumps or clumps on the surface, often several in one cup (about 75 x 75 px each).",
+      "possible_causes": "Inadequate cleaning (CIP) leaving deposits that detach into product, poor mixing, product setting in pipes during stoppages, temperature issues during fermentation.",
+      "risk": "Quality defect that may also indicate a cleaning failure, which carries a microbial risk.",
+      "recommended_action": "Reject the cup. Verify CIP records and cleaning effectiveness, check for deposits in pipes and the filler, review stoppage handling."
+    },
+    {
+      "class_id": 9,
+      "name": "underfill",
+      "display_name": "Underfill",
+      "category": "Fill level",
+      "severity": "major",
+      "description": "The cup contains less product than the target fill level.",
+      "visual_cues": "Visible gap between the product surface and the rim, with more of the cup wall showing (large box around 370 x 280 px).",
+      "possible_causes": "Filler dosing set too low, air in the product line, worn dosing piston, product supply interruption.",
+      "risk": "Net-quantity (weights and measures) non-compliance and consumer short-changing.",
+      "recommended_action": "Reject the cup. Check filler dose and calibration, look for air in the product line, and run a net-weight check on recent production."
+    },
+    {
+      "class_id": 10,
+      "name": "waterbubble",
+      "display_name": "Water bubble",
+      "category": "Liquid condition",
+      "severity": "minor",
+      "description": "Individual larger bubbles or pockets of water or liquid on the yoghurt surface.",
+      "visual_cues": "Distinct, smooth, rounded glossy pockets, larger than foam bubbles (around 110 x 85 px).",
+      "possible_causes": "Condensation dripping onto product, water left in equipment after cleaning, early whey release.",
+      "risk": "Appearance defect. Water left in equipment after cleaning can dilute the product and affect shelf life.",
+      "recommended_action": "Send for review. Check drainage after cleaning, condensation over the filler, and product temperature."
+    },
+    {
+      "class_id": 11,
+      "name": "waterlayer",
+      "display_name": "Water layer",
+      "category": "Liquid condition",
+      "severity": "minor",
+      "description": "A layer of liquid (whey) separated on top of the yoghurt, known as syneresis or whey separation.",
+      "visual_cues": "Glossy, translucent liquid film or pools across a large part of the surface (around 370 x 280 px).",
+      "possible_causes": "Low milk solids or protein, insufficient stabiliser, over-acidification, vibration or temperature abuse during storage and transport.",
+      "risk": "Quality and consumer-acceptance issue rather than a safety issue, but may signal formulation or cold-chain problems.",
+      "recommended_action": "Send for review. Check formulation (solids, stabiliser), fermentation end-point, and cold-chain temperatures."
+    }
+  ],
+  "guidelines": [
+    {
+      "id": "severity_policy",
+      "title": "Severity levels and disposition",
+      "text": "Critical defects (insect, hair, eyelash, plastic particle) are foreign bodies with food-safety risk: reject the cup, quarantine the batch segment and escalate to QA. Major defects (dust particle, residue, overfill, underfill) affect hygiene, seal integrity or legal fill quantity: reject the cup and correct the process. Minor defects (foam, water bubble, water layer) affect appearance: send for review and release if within appearance limits. A cup with no defects passes."
+    },
+    {
+      "id": "foreign_body_policy",
+      "title": "Foreign body handling",
+      "text": "Any physical contaminant found in a dairy product is treated as a non-conformance. Record the time, line and batch, keep the sample, quarantine product made around the same time, identify the source (people, pests, equipment, packaging), and record corrective actions. Repeated foreign bodies of the same type point to a systematic source."
+    },
+    {
+      "id": "fill_level_policy",
+      "title": "Fill level control",
+      "text": "Fill level is checked against the target fill line. Underfill risks breaching declared net quantity; overfill risks product on the rim, weak lid seals and leaks. Both are corrected by recalibrating the filler and verifying net weight on a sample."
+    },
+    {
+      "id": "location_guidance",
+      "title": "Interpreting defect location",
+      "text": "Defects near the rim or cup edge can affect sealing and may come from the lid, rim or packaging. Defects in the centre of the surface usually entered during filling or from the air above an open cup. Several defects of the same type in one cup suggest an ongoing source rather than a one-off event."
+    },
+    {
+      "id": "confidence_guidance",
+      "title": "Using detection confidence",
+      "text": "Detections with high confidence (above 0.70) can be acted on directly. Medium confidence (0.40-0.70) should be confirmed by an operator. Low-confidence detections may be false alarms, especially for very small defects such as dust particles and eyelashes, which are hard to see."
+    }
+  ]
+}

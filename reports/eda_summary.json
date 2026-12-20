@@ -1,0 +1,105 @@
+{
+  "images": {
+    "train": 393,
+    "val": 69,
+    "test": 27
+  },
+  "boxes": 1073,
+  "class_counts": {
+    "cup": 489,
+    "plasticparticle": 88,
+    "residue": 80,
+    "insect": 67,
+    "foam": 67,
+    "waterbubble": 62,
+    "dustparticle": 58,
+    "hair": 49,
+    "eyelash": 36,
+    "waterlayer": 36,
+    "underfill": 21,
+    "overfill": 20
+  },
+  "most_common_defect": "plasticparticle",
+  "least_common_defect": "overfill",
+  "imbalance_ratio_defects": 4.4,
+  "category_counts": {
+    "Physical contaminant": 298,
+    "Liquid condition": 245,
+    "Fill level": 41
+  },
+  "median_area_pct": {
+    "cup": 66.034,
+    "dustparticle": 0.377,
+    "eyelash": 0.368,
+    "foam": 7.68,
+    "hair": 6.873,
+    "insect": 0.309,
+    "overfill": 45.776,
+    "plasticparticle": 1.443,
+    "residue": 1.428,
+    "underfill": 25.309,
+    "waterbubble": 2.273,
+    "waterlayer": 25.301
+  },
+  "median_defect_size_px": {
+    "dustparticle": [
+      44.5,
+      37.5
+    ],
+    "eyelash": [
+      41.2,
+      38.0
+    ],
+    "foam": [
+      217.0,
+      147.0
+    ],
+    "hair": [
+      183.0,
+      172.0
+    ],
+    "insect": [
+      40.0,
+      34.0
+    ],
+    "overfill": [
+      499.6,
+      375.6
+    ],
+    "plasticparticle": [
+      91.0,
+      69.5
+    ],
+    "residue": [
+      76.0,
+      74.0
+    ],
+    "underfill": [
+      373.2,
+      277.8
+    ],
+    "waterbubble": [
+      110.0,
+      83.8
+    ],
+    "waterlayer": [
+      373.6,
+      278.3
+    ]
+  },
+  "images_with_multiple_defects": 72,
+  "val_instances": {
+    "cup": 69,
+    "foam": 16,
+    "residue": 16,
+    "insect": 12,
+    "overfill": 9,
+    "plasticparticle": 8,
+    "hair": 5,
+    "underfill": 5,
+    "waterlayer": 5,
+    "dustparticle": 4,
+    "eyelash": 4,
+    "waterbubble": 2
+  }
+}

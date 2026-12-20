@@ -1,0 +1,19 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+# rebuilt automatically
+data/raw/extracted/
+data/processed/data_abs.yaml
+knowledge_base/vector_store/
+# training runs (best weights are copied to models/, charts to reports/)
+runs/
+*.pt
+!models/best.pt
+# processed images are rebuilt from data/raw/archive.zip by `python -m src.preprocess`
+data/processed/*/images/

@@ -1,0 +1,236 @@
+{
+  "val": {
+    "precision": 0.896,
+    "recall": 0.713,
+    "f1": 0.794,
+    "mAP50": 0.796,
+    "mAP50_95": 0.519,
+    "per_class": [
+      {
+        "class": "cup",
+        "precision": 0.99,
+        "recall": 1.0,
+        "f1": 0.995,
+        "mAP50": 1.0,
+        "mAP50_95": 0.851
+      },
+      {
+        "class": "dustparticle",
+        "precision": 1.0,
+        "recall": 0.933,
+        "f1": 0.966,
+        "mAP50": 1.0,
+        "mAP50_95": 0.615
+      },
+      {
+        "class": "eyelash",
+        "precision": 0.941,
+        "recall": 1.0,
+        "f1": 0.97,
+        "mAP50": 1.0,
+        "mAP50_95": 0.651
+      },
+      {
+        "class": "foam",
+        "precision": 1.0,
+        "recall": 0.417,
+        "f1": 0.589,
+        "mAP50": 0.628,
+        "mAP50_95": 0.265
+      },
+      {
+        "class": "hair",
+        "precision": 0.822,
+        "recall": 0.2,
+        "f1": 0.322,
+        "mAP50": 0.398,
+        "mAP50_95": 0.231
+      },
+      {
+        "class": "insect",
+        "precision": 0.97,
+        "recall": 1.0,
+        "f1": 0.985,
+        "mAP50": 1.0,
+        "mAP50_95": 0.521
+      },
+      {
+        "class": "overfill",
+        "precision": 1.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mAP50": 0.208,
+        "mAP50_95": 0.092
+      },
+      {
+        "class": "plasticparticle",
+        "precision": 0.918,
+        "recall": 1.0,
+        "f1": 0.957,
+        "mAP50": 1.0,
+        "mAP50_95": 0.626
+      },
+      {
+        "class": "residue",
+        "precision": 0.776,
+        "recall": 1.0,
+        "f1": 0.874,
+        "mAP50": 1.0,
+        "mAP50_95": 0.693
+      },
+      {
+        "class": "underfill",
+        "precision": 1.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mAP50": 0.381,
+        "mAP50_95": 0.204
+      },
+      {
+        "class": "waterbubble",
+        "precision": 0.577,
+        "recall": 1.0,
+        "f1": 0.732,
+        "mAP50": 1.0,
+        "mAP50_95": 0.925
+      },
+      {
+        "class": "waterlayer",
+        "precision": 0.755,
+        "recall": 1.0,
+        "f1": 0.861,
+        "mAP50": 0.934,
+        "mAP50_95": 0.549
+      }
+    ],
+    "accuracy": {
+      "conf_threshold": 0.25,
+      "detection_accuracy": 0.832,
+      "image_accuracy": 0.696,
+      "images": 69,
+      "gt_boxes": 155,
+      "per_class_detection_accuracy": {
+        "cup": 1.0,
+        "dustparticle": 0.75,
+        "eyelash": 1.0,
+        "foam": 0.562,
+        "hair": 0.2,
+        "insect": 1.0,
+        "overfill": 0.0,
+        "plasticparticle": 1.0,
+        "residue": 1.0,
+        "underfill": 0.0,
+        "waterbubble": 1.0,
+        "waterlayer": 1.0
+      }
+    }
+  },
+  "test": {
+    "precision": 0.925,
+    "recall": 0.831,
+    "f1": 0.876,
+    "mAP50": 0.927,
+    "mAP50_95": 0.634,
+    "per_class": [
+      {
+        "class": "cup",
+        "precision": 0.976,
+        "recall": 1.0,
+        "f1": 0.988,
+        "mAP50": 1.0,
+        "mAP50_95": 0.852
+      },
+      {
+        "class": "dustparticle",
+        "precision": 0.904,
+        "recall": 1.0,
+        "f1": 0.949,
+        "mAP50": 1.0,
+        "mAP50_95": 0.484
+      },
+      {
+        "class": "eyelash",
+        "precision": 0.842,
+        "recall": 1.0,
+        "f1": 0.914,
+        "mAP50": 1.0,
+        "mAP50_95": 0.702
+      },
+      {
+        "class": "foam",
+        "precision": 1.0,
+        "recall": 0.938,
+        "f1": 0.968,
+        "mAP50": 1.0,
+        "mAP50_95": 0.751
+      },
+      {
+        "class": "hair",
+        "precision": 1.0,
+        "recall": 0.371,
+        "f1": 0.542,
+        "mAP50": 0.769,
+        "mAP50_95": 0.561
+      },
+      {
+        "class": "insect",
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.947,
+        "mAP50": 1.0,
+        "mAP50_95": 0.588
+      },
+      {
+        "class": "overfill",
+        "precision": 1.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mAP50": 0.5,
+        "mAP50_95": 0.2
+      },
+      {
+        "class": "plasticparticle",
+        "precision": 0.883,
+        "recall": 1.0,
+        "f1": 0.938,
+        "mAP50": 1.0,
+        "mAP50_95": 0.751
+      },
+      {
+        "class": "waterbubble",
+        "precision": 0.784,
+        "recall": 1.0,
+        "f1": 0.879,
+        "mAP50": 1.0,
+        "mAP50_95": 0.95
+      },
+      {
+        "class": "waterlayer",
+        "precision": 0.964,
+        "recall": 1.0,
+        "f1": 0.982,
+        "mAP50": 1.0,
+        "mAP50_95": 0.5
+      }
+    ],
+    "accuracy": {
+      "conf_threshold": 0.25,
+      "detection_accuracy": 0.926,
+      "image_accuracy": 0.852,
+      "images": 27,
+      "gt_boxes": 54,
+      "per_class_detection_accuracy": {
+        "cup": 1.0,
+        "dustparticle": 1.0,
+        "eyelash": 1.0,
+        "foam": 1.0,
+        "hair": 0.4,
+        "insect": 1.0,
+        "overfill": 0.0,
+        "plasticparticle": 1.0,
+        "waterbubble": 1.0,
+        "waterlayer": 1.0
+      }
+    }
+  }
+}

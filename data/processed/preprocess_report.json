@@ -1,0 +1,74 @@
+{
+  "splits": {
+    "train": {
+      "images_in": 393,
+      "images_out": 393,
+      "boxes": 864,
+      "polygons_converted": 446,
+      "class_counts": {
+        "cup": 393,
+        "dustparticle": 50,
+        "eyelash": 30,
+        "foam": 49,
+        "hair": 39,
+        "insect": 52,
+        "overfill": 10,
+        "plasticparticle": 76,
+        "residue": 64,
+        "underfill": 16,
+        "waterbubble": 58,
+        "waterlayer": 27
+      },
+      "image_sizes": {
+        "640x640": 393
+      }
+    },
+    "val": {
+      "images_in": 69,
+      "images_out": 69,
+      "boxes": 155,
+      "polygons_converted": 88,
+      "class_counts": {
+        "cup": 69,
+        "dustparticle": 4,
+        "eyelash": 4,
+        "foam": 16,
+        "hair": 5,
+        "insect": 12,
+        "overfill": 9,
+        "plasticparticle": 8,
+        "residue": 16,
+        "underfill": 5,
+        "waterbubble": 2,
+        "waterlayer": 5
+      },
+      "image_sizes": {
+        "640x640": 69
+      }
+    },
+    "test": {
+      "images_in": 27,
+      "images_out": 27,
+      "boxes": 54,
+      "polygons_converted": 32,
+      "class_counts": {
+        "cup": 27,
+        "dustparticle": 4,
+        "eyelash": 2,
+        "foam": 2,
+        "hair": 5,
+        "insect": 3,
+        "overfill": 1,
+        "plasticparticle": 4,
+        "residue": 0,
+        "underfill": 0,
+        "waterbubble": 2,
+        "waterlayer": 4
+      },
+      "image_sizes": {
+        "640x640": 27
+      }
+    }
+  },
+  "issues": {}
+}
